@@ -41,7 +41,7 @@ Every app uses the same server URL. Each page below has the steps, plan notes an
 | App | How | Steps |
 |---|---|---|
 | Claude | Customize > Connectors > Add custom connector, paste the URL, sign in | [socialk.it/en/mcp/claude](https://socialk.it/en/mcp/claude) |
-| ChatGPT | chatgpt.com/plugins > Add custom MCP server, choose OAuth. Full use needs Business, Enterprise or Edu | [socialk.it/en/mcp/chatgpt](https://socialk.it/en/mcp/chatgpt) |
+| ChatGPT | [SocialKit in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b0844e1d110819192d5b06667998a3d) > Connect, then sign in. Every ChatGPT plan | [socialk.it/en/mcp/chatgpt](https://socialk.it/en/mcp/chatgpt) |
 | Cursor | Plugin from this repo, or the `mcp.json` below | [socialk.it/en/mcp/cursor](https://socialk.it/en/mcp/cursor) |
 | VS Code | Chat: Open Customizations > MCP Servers > Add Server, HTTP, paste the URL, sign in | [socialk.it/en/mcp/vs-code](https://socialk.it/en/mcp/vs-code) |
 | Claude Code | One command with a personal key (below) | [socialk.it/en/mcp/claude-code](https://socialk.it/en/mcp/claude-code) |
