@@ -1,6 +1,6 @@
 # SocialKit MCP
 
-[SocialKit](https://socialk.it) is a social media scheduler. Its remote MCP server lets an AI app write, schedule and check posts on 11 networks and read analytics in your SocialKit account.
+[SocialKit](https://socialk.it) is a social media scheduler. Its remote MCP server lets an AI app write, schedule and check posts on 12 networks and read analytics in your SocialKit account.
 
 Server URL (Streamable HTTP):
 
@@ -23,7 +23,7 @@ The server is hosted by SocialKit and its code is closed source. This repository
 - Tags: list, create and update tags, attach them to posts or remove them.
 - Analytics: a summary, per account and per post.
 
-Networks: X, LinkedIn, Facebook, Instagram, TikTok, YouTube, Pinterest, Threads, Bluesky, Mastodon and Google Business Profile.
+Networks: X, LinkedIn, Facebook, Instagram, TikTok, YouTube, Pinterest, Snapchat, Threads, Bluesky, Mastodon and Google Business Profile.
 
 It works with your role in SocialKit. A post that needs approval waits for it.
 

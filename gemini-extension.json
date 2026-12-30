@@ -1,7 +1,7 @@
 {
   "name": "socialkit-mcp",
   "version": "1.0.0",
-  "description": "Draft, schedule and publish posts on 11 social networks and read analytics from Gemini CLI, through SocialKit.",
+  "description": "Draft, schedule and publish posts on 12 social networks and read analytics from Gemini CLI, through SocialKit.",
   "settings": [
     {
       "name": "SocialKit personal key",
