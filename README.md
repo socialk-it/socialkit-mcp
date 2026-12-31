@@ -14,18 +14,20 @@ The server is hosted by SocialKit and its code is closed source. This repository
 
 ## What it does
 
-32 tools, grouped like this:
+40 tools (19 only read, 18 change something, 3 remove something), grouped like this:
 
-- Workspaces and accounts: list your workspaces and connected accounts, see what each account can do, list or create Pinterest boards.
+- Workspaces and accounts: list your workspaces and connected accounts, see what each account can do and which boards a Pinterest account has.
+- Account groups: list, create, change and delete groups of accounts, such as one client's profiles.
 - Posts: list, read, create, update, duplicate, delete and restore posts, and edit or remove the version for one network.
 - Schedule: schedule or unschedule a post, add it to the queue, find the best posting times.
-- Media: list media, upload from a public link, check an upload.
+- Approval: send a post for approval or take it back, list who can approve, and approve, decline or send back a teammate's post.
+- Media: list media and the people you can @mention, upload from a public link, check an upload.
 - Tags: list, create and update tags, attach them to posts or remove them.
 - Analytics: a summary, per account and per post.
 
 Networks: X, LinkedIn, Facebook, Instagram, TikTok, YouTube, Pinterest, Snapchat, Threads, Bluesky, Mastodon and Google Business Profile.
 
-It works with your role in SocialKit. A post that needs approval waits for it.
+It works with your role in SocialKit. A post that needs approval waits for it. Only a user who can approve can approve through an AI app, and never a post that user sent for approval.
 
 ## Sign in
 
@@ -40,11 +42,11 @@ Every app uses the same server URL. Each page below has the steps, plan notes an
 
 | App | How | Steps |
 |---|---|---|
-| Claude | Customize > Connectors > Add custom connector, paste the URL, sign in | [socialk.it/en/mcp/claude](https://socialk.it/en/mcp/claude) |
+| Claude | [SocialKit in Claude's connector directory](https://claude.ai/directory/socialkit) > Connect, then sign in. Every Claude plan. Or add the URL as a custom connector | [socialk.it/en/mcp/claude](https://socialk.it/en/mcp/claude) |
 | ChatGPT | [SocialKit in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b0844e1d110819192d5b06667998a3d) > Connect, then sign in. Every ChatGPT plan | [socialk.it/en/mcp/chatgpt](https://socialk.it/en/mcp/chatgpt) |
 | Cursor | Plugin from this repo, or the `mcp.json` below | [socialk.it/en/mcp/cursor](https://socialk.it/en/mcp/cursor) |
 | VS Code | Chat: Open Customizations > MCP Servers > Add Server, HTTP, paste the URL, sign in | [socialk.it/en/mcp/vs-code](https://socialk.it/en/mcp/vs-code) |
-| Claude Code | One command with a personal key (below) | [socialk.it/en/mcp/claude-code](https://socialk.it/en/mcp/claude-code) |
+| Claude Code | One command, then sign in in the browser (below) | [socialk.it/en/mcp/claude-code](https://socialk.it/en/mcp/claude-code) |
 | Gemini CLI | Extension from this repo, or one command with a personal key (below) | [socialk.it/en/mcp/gemini](https://socialk.it/en/mcp/gemini) |
 
 More apps (Codex, Windsurf, Grok, Perplexity, Notion, n8n, Zapier, Make and others) are listed at [socialk.it/en/mcp](https://socialk.it/en/mcp).
@@ -52,11 +54,15 @@ More apps (Codex, Windsurf, Grok, Perplexity, Notion, n8n, Zapier, Make and othe
 ### Claude Code
 
 ```bash
+claude mcp add --transport http --scope user socialkit https://app.socialk.it/core/mcp
+```
+
+Then type `/mcp` in Claude Code, choose socialkit and **Authenticate**: your browser opens SocialKit, where you sign in and allow access. For scripts and CI, use a personal key:
+
+```bash
 claude mcp add --transport http --scope user socialkit https://app.socialk.it/core/mcp \
   --header "Authorization: Bearer YOUR_PERSONAL_KEY"
 ```
-
-The browser sign-in of Claude Code does not work with SocialKit today, so use the key.
 
 ### Cursor
 

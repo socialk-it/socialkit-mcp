@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "it.socialk/socialkit",
   "title": "SocialKit (socialk.it)",
-  "description": "Draft, schedule and publish posts on X, LinkedIn, Instagram, TikTok, YouTube and 6 more networks.",
+  "description": "Draft, schedule and publish posts on X, LinkedIn, Instagram, TikTok, YouTube and 7 more networks.",
   "repository": {
     "url": "https://github.com/socialk-it/socialkit-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://socialk.it/en/mcp",
   "icons": [
     {
